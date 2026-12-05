@@ -1,8 +1,8 @@
 class Tinyfind < Formula
   desc "Find any file or app on your Mac by name"
   homepage "https://github.com/cktang88/tinyfind"
-  url "https://github.com/cktang88/tinyfind/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "6725d3a9cbfe43abf8c12a4505ffb25b964a24bb43325adf2b8211a1135e0d28"
+  url "https://github.com/cktang88/tinyfind/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "7a4f3ccfe4903a9ecb104aeb556d87d2da9bf95b1fe69e856332eee0221c73e8"
 
   depends_on macos: :sonoma
   uses_from_macos "swift" => :build
@@ -17,7 +17,8 @@ class Tinyfind < Formula
 
   def caveats
     <<~EOS
-      Put TinyFind in Applications, then open it and press ⌥Space:
+      Turn off "Show Spotlight search" in System Settings → Keyboard → Keyboard Shortcuts → Spotlight.
+      Run these commands, then press ⌘Space to open TinyFind.
         ln -sf #{opt_prefix}/TinyFind.app /Applications/TinyFind.app
         open /Applications/TinyFind.app
     EOS
