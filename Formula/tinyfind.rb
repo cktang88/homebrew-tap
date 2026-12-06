@@ -1,8 +1,8 @@
 class Tinyfind < Formula
   desc "Find any file or app on your Mac by name"
   homepage "https://github.com/cktang88/tinyfind"
-  url "https://github.com/cktang88/tinyfind/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "048ec4d64fc80b4507fe67e5a91c3fa6417b1f893afc4cf363a22912f7ecc16e"
+  url "https://github.com/cktang88/tinyfind/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "c49d8926c41984825d6e78f2e753eb71ec1321ab1e8a7c18296a84350c95a308"
 
   depends_on macos: :sonoma
   uses_from_macos "swift" => :build
