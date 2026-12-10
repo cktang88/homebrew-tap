@@ -1,6 +1,6 @@
 cask "tinyfind" do
-  version "0.6.4"
-  sha256 "a7a52462869c4abe30725fd610a6b9f64370e13a71813b5dece72f9c8e556dda"
+  version "0.6.5"
+  sha256 "e9c872582e9920e76b7ec04f62ca89097bfffc29597c27159cdccc181fd81934"
 
   url "https://github.com/cktang88/tinyfind/releases/download/v#{version}/TinyFind.zip"
   name "TinyFind"
